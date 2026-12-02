@@ -17,6 +17,8 @@ const Ball = (props) => {
   return (
     <group position={props.position || [0, 0, 0]} scale={props.scale || 1}>
     <Float speed={2.5} rotationIntensity={1} floatIntensity={2}>
+      <ambientLight intensity={0.25} />
+      <directionalLight position={[0, 0, 0.05]} />
       <>
         <mesh castShadow receiveShadow scale={2.75}>
           <icosahedronGeometry args={[1, 2]} />
@@ -44,8 +46,6 @@ const BallCanvas = ({ icon }) => {
     <Canvas frameloop="always" gl={{ preserveDrawingBuffer: true }}>
       <Suspense fallback={<Loader />}>
         <OrbitControls enableZoom={false} position0={0} />
-        <ambientLight intensity={0.25} />
-        <directionalLight position={[0, 0, 0.05]} />
         <Ball imgUrl={icon} />
       </Suspense>
 
@@ -58,8 +58,6 @@ const BallCanvas = ({ icon }) => {
 // contexts). Each <BallView> gets its own scene and camera, clipped to `track`.
 const BallView = ({ track, icon }) => (
   <View track={track}>
-    <ambientLight intensity={0.25} />
-    <directionalLight position={[0, 0, 0.05]} />
     <Suspense fallback={null}>
       <Ball imgUrl={icon} />
     </Suspense>
