@@ -1,15 +1,15 @@
 import { motion } from "framer-motion";
 import { styles } from "../styles";
-import { bwmap, worldmap } from "../assets";
+import { bwmap, worldmap, profilePhoto } from "../assets";
 import { profile } from "../constants";
 
 const Hero = () => {
   return (
     <>
-      <div className="absolute top-0 left-0 z-0 h-[100vh] w-screen">
+      <div className="absolute top-0 left-0 z-0 h-[100vh] w-full">
         <img src={bwmap} alt="world map" className="w-full h-full md:block hidden object-cover" />
       </div>
-      <div className="absolute top-0 left-0 z-0 h-[100vh] w-screen">
+      <div className="absolute top-0 left-0 z-0 h-[100vh] w-full">
         <img src={worldmap} alt="world map" className="w-full h-full md:hidden block object-cover" />
       </div>
       <section
@@ -92,8 +92,15 @@ const Hero = () => {
           </a>
         </div>
 
-        {/* Your image comes here. Feel free to remove image if you don't plan to have one.*/}
-        <div></div>
+        <motion.img
+          src={profilePhoto}
+          alt="Zafar Norkulov"
+          initial={{ opacity: 0, x: 60 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 1, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+          className="absolute bottom-0 right-[3vw] z-[1] md:block hidden h-[72%]
+          w-auto max-w-none pointer-events-none select-none"
+        />
       </section>
     </>
   );

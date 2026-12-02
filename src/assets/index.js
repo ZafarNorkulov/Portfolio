@@ -40,6 +40,7 @@ import jest from "./tech/jest.svg";
 
 import topskill from "./company/topskill-modified.png";
 
+import profilePhoto from "./personal/zafar.png";
 import onlessCover from "./projects/onless.jpg";
 import seedCover from "./projects/seed.jpg";
 import golobe from "./projects/traveling.png";
@@ -87,5 +88,6 @@ export {
   anthropic,
   jest,
   onlessCover,
+  profilePhoto,
   seedCover,
 };

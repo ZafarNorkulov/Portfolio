@@ -29,18 +29,17 @@ const ProjectCard = ({
       h-[420px] cursor-pointer card-shadow
       transition-[flex] duration-[800ms] ease-[cubic-bezier(0.22,1,0.36,1)]`}
       onClick={() => handleClick(id)}>
-      <div
-        className="absolute top-0 left-0 z-10 bg-jetLight 
-      h-full w-full opacity-[0.5] rounded-[24px]"></div>
-
-      <img
-        src={image}
-        alt={name}
-        className={`absolute w-full h-full object-cover rounded-[24px]
-        transition-[transform,opacity] duration-[800ms] ease-out ${
-          active === id ? 'scale-100 opacity-100' : 'scale-105 opacity-90'
-        }`}
-      />
+      <div className="absolute inset-0 overflow-hidden rounded-[24px]">
+        <img
+          src={image}
+          alt={name}
+          className={`absolute inset-0 w-full h-full object-cover
+          transition-transform duration-[800ms] ease-out ${
+            active === id ? 'scale-100' : 'scale-110'
+          }`}
+        />
+        <div className="absolute inset-0 z-10 bg-jetLight opacity-[0.5]"></div>
+      </div>
 
       {active !== id ? (
         <div className="flex items-center justify-start pr-[4.5rem]">
