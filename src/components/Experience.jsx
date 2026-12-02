@@ -33,11 +33,17 @@ const ExperienceCard = ({ experience }) => (
     iconStyle={{ background: experience.iconBg }}
     icon={
       <div className="flex justify-center items-center w-full h-full">
-        <img
-          src={experience.icon}
-          alt={experience.company_name}
-          className="w-[60%] h-[60%] object-contain"
-        />
+        {experience.icon ? (
+          <img
+            src={experience.icon}
+            alt={experience.company_name}
+            className="w-[60%] h-[60%] object-contain"
+          />
+        ) : (
+          <span className="text-timberWolf text-[28px] font-black font-poppins">
+            {experience.initial}
+          </span>
+        )}
       </div>
     }>
     <div>
@@ -47,8 +53,24 @@ const ExperienceCard = ({ experience }) => (
       <p
         className="text-taupe text-[22px] font-semibold font-overcameBold tracking-[1px]"
         style={{ margin: 0 }}>
-        {experience.company_name}
+        {experience.link ? (
+          <a href={experience.link} target="_blank" rel="noreferrer">
+            {experience.company_name}
+          </a>
+        ) : (
+          experience.company_name
+        )}
       </p>
+      {experience.summary && (
+        <p className="text-taupe text-[14px] mt-2">{experience.summary}</p>
+      )}
+      {experience.points && (
+        <ul className="mt-3 list-disc pl-5 text-jetLight text-[14px] leading-[22px] flex flex-col gap-1">
+          {experience.points.map((point) => (
+            <li key={point}>{point}</li>
+          ))}
+        </ul>
+      )}
     </div>
   </VerticalTimelineElement>
 );

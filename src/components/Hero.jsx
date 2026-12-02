@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { styles } from "../styles";
 import { bwmap, worldmap } from "../assets";
+import { profile } from "../constants";
 
 const Hero = () => {
   return (
@@ -40,8 +41,27 @@ const Hero = () => {
             <p className={`${styles.heroSubText} mt-2 text-eerieBlack`}>
               <span className="whitespace-nowrap">I&apos;m a Frontend Developer.</span>{" "}
               <br className="md:block hidden" />
-              Welcome to my portfolio site!
+              React, Next.js and React Native.
             </p>
+            <div className="mt-6 flex flex-wrap gap-4">
+              <a
+                href={profile.cvUrl}
+                download
+                className="live-demo bg-jetLight text-timberWolf font-bold font-beckman
+                text-[16px] py-3 px-6 rounded-[10px] hover:bg-battleGray
+                hover:text-eerieBlack transition duration-[0.2s] ease-in-out"
+              >
+                DOWNLOAD CV
+              </a>
+              <a
+                href="#contact"
+                className="text-eerieBlack font-bold font-beckman text-[16px] py-3 px-6
+                rounded-[10px] border-2 border-eerieBlack hover:bg-eerieBlack
+                hover:text-timberWolf transition duration-[0.2s] ease-in-out"
+              >
+                CONTACT ME
+              </a>
+            </div>
           </div>
           <div
             className="w-screen flex flex-col items-start 

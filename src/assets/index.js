@@ -32,9 +32,17 @@ import bootstrap from "./tech/bootstrap.png";
 import antd from "./tech/ant-design.svg";
 import vitejs from "./tech/vitejs.svg";
 import mui from "./tech/mui.svg";
+import redux from "./tech/redux.svg";
+import reactquery from "./tech/reactquery.svg";
+import expo from "./tech/expo.svg";
+import telegram from "./tech/telegram.svg";
+import anthropic from "./tech/anthropic.svg";
+import jest from "./tech/jest.svg";
 
 import topskill from "./company/topskill-modified.png";
 
+import onlessCover from "./projects/onless.jpg";
+import seedCover from "./projects/seed.jpg";
 import space from "./projects/space-hub.png";
 import golobe from "./projects/traveling.png";
 import topskillDashboard from "./projects/topskillDashboard.png";
@@ -76,4 +84,12 @@ export {
   stiTransportation,
   space,
   topskill,
+  redux,
+  reactquery,
+  expo,
+  telegram,
+  anthropic,
+  jest,
+  onlessCover,
+  seedCover,
 };

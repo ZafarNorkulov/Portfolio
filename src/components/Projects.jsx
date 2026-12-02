@@ -13,6 +13,9 @@ const ProjectCard = ({
   image,
   repo,
   demo,
+  demoLabel,
+  store,
+  tags,
   index,
   active,
   handleClick,
@@ -50,7 +53,7 @@ const ProjectCard = ({
           <div
             className="absolute bottom-0 p-8 justify-start w-full 
             flex-col bg-[rgba(122,122,122,0.5)] rounded-b-[24px] z-20">
-            <div className="absolute inset-0 flex justify-end m-3">
+            {repo && <div className="absolute inset-0 flex justify-end m-3">
               <div
                 onClick={() => window.open(repo, '_blank')}
                 className="bg-night sm:w-11 sm:h-11 w-10 h-10 rounded-full 
@@ -62,7 +65,7 @@ const ProjectCard = ({
                   className="w-4/5 h-4/5 object-contain"
                 />
               </div>
-            </div>
+            </div>}
 
             <h2
               className="font-bold sm:text-[32px] text-[24px] 
@@ -75,7 +78,17 @@ const ProjectCard = ({
               font-poppins tracking-[1px]">
               {description}
             </p>
-            <button
+            <div className="mt-2 flex flex-wrap gap-3">
+              {tags.map((tag) => (
+                <span
+                  key={tag.name}
+                  className="text-timberWolf sm:text-[13px] text-[11px] font-poppins">
+                  #{tag.name}
+                </span>
+              ))}
+            </div>
+            <div className="flex flex-wrap gap-3">
+            {demo && <button
               className="live-demo flex justify-between 
               sm:text-[16px] text-[14px] text-timberWolf 
               font-bold font-beckman items-center py-5 pl-2 pr-3 
@@ -101,8 +114,21 @@ const ProjectCard = ({
                 className="btn-icon sm:w-[34px] sm:h-[34px] 
                   w-[30px] h-[30px] object-contain"
               />
-              LIVE DEMO
-            </button>
+              {demoLabel || 'LIVE DEMO'}
+            </button>}
+            {store && (
+              <button
+                className="live-demo flex items-center justify-center
+                sm:text-[16px] text-[14px] text-timberWolf font-bold
+                font-beckman py-5 px-4 whitespace-nowrap sm:h-[50px]
+                h-[46px] rounded-[10px] glassmorphism sm:mt-[22px]
+                mt-[16px] hover:bg-battleGray hover:text-eerieBlack
+                transition duration-[0.2s] ease-in-out"
+                onClick={() => window.open(store, '_blank')}>
+                GOOGLE PLAY
+              </button>
+            )}
+            </div>
           </div>
         </>
       )}
@@ -111,7 +137,7 @@ const ProjectCard = ({
 };
 
 const Projects = () => {
-  const [active, setActive] = useState('project-2');
+  const [active, setActive] = useState('project-1');
 
   return (
     <div className="-mt-[6rem]">
@@ -124,7 +150,9 @@ const Projects = () => {
         <motion.p
           variants={fadeIn('', '', 0.1, 1)}
           className="mt-4 text-taupe text-[18px] max-w-3xl leading-[30px]">
-          In my portfolio, you&apos;ll find projects that demonstrate my commitment to learning and my enthusiasm for frontend development. These projects are stepping stones in my journey, showcasing my dedication to building responsive and visually appealing web applications.
+          A selection of products I have built: a driving-school platform with
+          web, mobile and Telegram apps, a startup-teams platform, an online
+          course platform and a company website.
         </motion.p>
       </div>
 
