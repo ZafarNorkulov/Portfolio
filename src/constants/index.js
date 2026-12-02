@@ -149,7 +149,7 @@ const experiences = [
       'Built the in-app video explanation player for exam questions (React Native, Expo), shipped behind a feature flag for a staged Android rollout.',
       'Wrote a typed API decoder and TanStack Query hooks that decide video access, and added a moving watermark to protect paid content.',
       'Designed every player state (loading, error, offline, dark mode) in 3 languages, covered with Jest tests.',
-      'Introduced an AI tri-review: every PR was checked independently by Claude, Codex and Antigravity.',
+      'Introduced an AI tri-review: every PR was checked independently by Claude, Codex, Antigravity and Kimi.',
     ],
   },
   {
@@ -158,7 +158,7 @@ const experiences = [
     icon: freelanceLogo,
     iconFull: true,
     iconBg: '#2563eb',
-    date: 'Oct 2023 - Dec 2025',
+    date: 'Oct 2024 - Dec 2025',
     summary: 'Investment, startup and business web products for Russian-speaking teams.',
     points: [
       'Busipool: investment platform, built the client-facing frontend.',
@@ -187,7 +187,7 @@ const experiences = [
     date: 'Mar 2023 - Aug 2023',
     summary: 'Online platform selling courses in modern professions.',
     points: [
-      'Built the course catalog and learning pages for courses in programming, graphic design and motion design (React, React Query, Ant Design).',
+      'Built the course catalog and learning pages for courses in programming, graphic design and motion design (React, Next.js, React Query, Ant Design).',
     ],
   },
 ];
@@ -228,6 +228,7 @@ const projects = [
       'Online platform selling courses in modern professions: programming, graphic design and motion design.',
     tags: [
       { name: 'React', color: 'blue-text-gradient' },
+      { name: 'Next JS', color: 'green-text-gradient' },
       { name: 'React Query', color: 'green-text-gradient' },
       { name: 'Ant Design', color: 'pink-text-gradient' },
     ],
