@@ -22,6 +22,10 @@ import {
   onlessCover,
   seedCover,
 } from '../assets';
+import onlessLogo from '../assets/company/onless.svg';
+import mohirdevLogo from '../assets/company/mohirdev.svg';
+import freelanceLogo from '../assets/company/freelance.svg';
+import topskillLogo from '../assets/company/topskill.svg';
 
 export const navLinks = [
   {
@@ -121,11 +125,12 @@ export const aiTools = [
 
 const experiences = [
   {
-    title: 'Frontend / React Native Developer',
+    title: 'Frontend and React Native Developer',
     company_name: 'Onless',
     link: 'https://onless.uz',
-    initial: 'O',
-    iconBg: '#e8590c',
+    icon: onlessLogo,
+    iconFull: true,
+    iconBg: '#ffffff',
     date: 'Aug 2026 - Dec 2026',
     summary:
       'Online driving-school platform for Uzbekistan: web, iOS / Android and a Telegram Mini App.',
@@ -140,8 +145,9 @@ const experiences = [
   {
     title: 'Frontend Developer',
     company_name: 'Freelance, clients in Russia',
-    initial: 'F',
-    iconBg: '#1d4f8c',
+    icon: freelanceLogo,
+    iconFull: true,
+    iconBg: '#2563eb',
     date: 'Oct 2023 - Dec 2025',
     summary: 'Investment, startup and business web products for Russian-speaking teams.',
     points: [
@@ -154,8 +160,8 @@ const experiences = [
     title: 'Frontend Developer',
     company_name: 'Mohirdev',
     link: 'https://mohir.dev',
-    initial: 'M',
-    iconBg: '#2563eb',
+    icon: mohirdevLogo,
+    iconBg: '#ffffff',
     date: 'Aug 2023 - Jan 2024',
     summary: 'Online IT education platform.',
     points: [
@@ -165,7 +171,8 @@ const experiences = [
   {
     title: 'Frontend Developer',
     company_name: 'Topskill',
-    initial: 'T',
+    icon: topskillLogo,
+    iconFull: true,
     iconBg: '#333333',
     date: 'Mar 2023 - Aug 2023',
     summary: 'Online platform selling courses in modern professions.',
