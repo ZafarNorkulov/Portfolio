@@ -59,6 +59,13 @@ const About = () => {
         caught by another.
       </motion.p>
 
+      <motion.p
+        variants={fadeIn('', '', 0.3, 1)}
+        className="mt-4 text-[#52525b] text-[18px] max-w-3xl leading-[30px]">
+        Languages: <Hl>Uzbek</Hl> (native), Tajik (B2), English (B1),
+        Russian (A2).
+      </motion.p>
+
       <div className="mt-10 flex flex-wrap gap-6 max-w-3xl">
         {stats.map((item) => (
           <div

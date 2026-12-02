@@ -159,7 +159,7 @@ const experiences = [
     iconFull: true,
     iconBg: '#2563eb',
     date: 'Oct 2024 - Dec 2025',
-    summary: 'Investment, startup and business web products for Russian-speaking teams.',
+    summary: 'Investment, startup and business web products for clients in Russia.',
     points: [
       'Busipool: investment platform, built the client-facing frontend.',
       'Startup Seed: platform where founders publish projects and assemble teams, built project and profile pages.',
@@ -168,7 +168,7 @@ const experiences = [
   },
   {
     title: 'Frontend Developer',
-    company_name: 'Mohirdev',
+    company_name: 'MohirDev',
     link: 'https://mohir.dev',
     icon: mohirdevLogo,
     iconBg: '#ffffff',
