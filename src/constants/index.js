@@ -60,8 +60,8 @@ export const profile = {
   telegramHandle: '@Zafar_Norkulov',
   linkedin: 'https://www.linkedin.com/in/zafar-norkulov',
   linkedinHandle: 'in/zafar-norkulov',
-  instagram: '',
-  instagramHandle: '',
+  instagram: 'https://www.instagram.com/zafar__norkulov',
+  instagramHandle: '@zafar__norkulov',
   links: [
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/zafar-norkulov' },
     { label: 'GitHub', url: 'https://github.com/ZafarNorkulov' },
