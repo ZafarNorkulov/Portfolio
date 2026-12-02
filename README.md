@@ -16,15 +16,6 @@ Live: https://z-portfolio.vercel.app
 
 React 18, Vite, Tailwind CSS, Three.js (`@react-three/fiber`), Framer Motion, EmailJS.
 
-## Run locally
-
-```
-npm install
-npm run dev
-```
-
-Production build: `npm run build`.
-
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/zafar-norkulov
