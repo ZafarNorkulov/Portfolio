@@ -38,7 +38,6 @@ import telegram from "./tech/telegram.svg";
 import anthropic from "./tech/anthropic.svg";
 import jest from "./tech/jest.svg";
 
-import topskill from "./company/topskill-modified.png";
 
 import profilePhoto from "./personal/zafar.png";
 import onlessCover from "./projects/onless.jpg";
@@ -80,7 +79,6 @@ export {
   golobe,
   topskillDashboard,
   stiTransportation,
-  topskill,
   redux,
   reactquery,
   expo,

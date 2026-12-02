@@ -16,8 +16,12 @@ const Tech = () => {
 
       <div className="flex flex-wrap justify-center gap-10 mt-14">
         {technologies.map((technology) => (
-          <div className="w-28 h-28" key={technology.name}>
-            <BallCanvas icon={technology.icon} />
+          <div
+            className="w-28 h-28 rounded-full"
+            key={technology.name}
+            title={technology.name}
+            style={{ boxShadow: `0 0 28px -4px ${technology.color}88` }}>
+            <BallCanvas icon={technology.icon} color={technology.ball} />
           </div>
         ))}
       </div>

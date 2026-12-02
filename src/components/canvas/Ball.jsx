@@ -14,12 +14,12 @@ const Ball = (props) => {
 
   return (
     <Float speed={2.5} rotationIntensity={1} floatIntensity={2}>
-      <ambientLight intensity={0.25} />
-      <directionalLight position={[0, 0, 0.05]} />
+      <ambientLight intensity={1.1} />
+      <directionalLight position={[2, 3, 4]} intensity={1.6} />
       <mesh castShadow receiveShadow scale={2.75}>
         <icosahedronGeometry args={[1, 2]} />
         <meshStandardMaterial
-          color="#3d3d3d"
+          color={props.color}
           polygonOffset
           polygonOffsetFactor={-5}
           flatShading
@@ -35,12 +35,12 @@ const Ball = (props) => {
   );
 };
 
-const BallCanvas = ({ icon }) => {
+const BallCanvas = ({ icon, color = "#f4f4f6" }) => {
   return (
     <Canvas frameloop="always" gl={{ preserveDrawingBuffer: true }}>
       <Suspense fallback={<Loader />}>
         <OrbitControls enableZoom={false} position0={0} />
-        <Ball imgUrl={icon} />
+        <Ball imgUrl={icon} color={color} />
       </Suspense>
 
       <Preload all />

@@ -92,15 +92,21 @@ const Hero = () => {
           </a>
         </div>
 
-        <motion.img
-          src={profilePhoto}
-          alt="Zafar Norkulov"
+        <motion.div
           initial={{ opacity: 0, x: 60 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-          className="absolute bottom-0 right-[3vw] z-[1] md:block hidden h-[72%]
-          w-auto max-w-none pointer-events-none select-none"
-        />
+          className="absolute -bottom-6 right-[3vw] z-[1] md:block hidden h-[72%]
+          pointer-events-none"
+        >
+          <motion.img
+            src={profilePhoto}
+            alt="Zafar Norkulov"
+            animate={{ y: [0, -12, 0] }}
+            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+            className="h-full w-auto max-w-none select-none"
+          />
+        </motion.div>
       </section>
     </>
   );
