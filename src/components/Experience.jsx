@@ -48,11 +48,6 @@ const ExperienceCard = ({ experience }) => (
     }>
     <div>
       <h3 className="text-jetLight text-[24px] font-bold font-beckman tracking-[2px]">
-        {experience.title}
-      </h3>
-      <p
-        className="text-taupe text-[22px] font-semibold font-overcameBold tracking-[1px]"
-        style={{ margin: 0 }}>
         {experience.link ? (
           <a href={experience.link} target="_blank" rel="noreferrer">
             {experience.company_name}
@@ -60,6 +55,11 @@ const ExperienceCard = ({ experience }) => (
         ) : (
           experience.company_name
         )}
+      </h3>
+      <p
+        className="text-taupe text-[22px] font-semibold font-overcameBold tracking-[1px]"
+        style={{ margin: 0 }}>
+        {experience.title}
       </p>
       {experience.summary && (
         <p className="text-taupe text-[14px] mt-2">{experience.summary}</p>
