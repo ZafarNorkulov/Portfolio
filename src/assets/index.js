@@ -27,7 +27,7 @@ import javascript from "./tech/javascript.png";
 import reactjs from "./tech/reactjs.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
-import nextjs from "./tech/nextjs.png";
+import nextjs from "./tech/nextjs.svg";
 import bootstrap from "./tech/bootstrap.png";
 import antd from "./tech/ant-design.svg";
 import vitejs from "./tech/vitejs.svg";
@@ -36,7 +36,6 @@ import reactquery from "./tech/reactquery.svg";
 import expo from "./tech/expo.svg";
 import telegram from "./tech/telegram.svg";
 import anthropic from "./tech/anthropic.svg";
-import jest from "./tech/jest.svg";
 
 
 import profilePhoto from "./personal/zafar.png";
@@ -84,7 +83,6 @@ export {
   expo,
   telegram,
   anthropic,
-  jest,
   onlessCover,
   profilePhoto,
   seedCover,

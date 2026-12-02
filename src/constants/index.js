@@ -16,7 +16,6 @@ import {
   expo,
   telegram,
   anthropic,
-  jest,
   topskillDashboard,
   stiTransportation,
   onlessCover,
@@ -107,7 +106,6 @@ const technologies = [
   { name: 'Tailwind CSS', icon: tailwind },
   { name: 'Ant Design', icon: antd },
   { name: 'Vite JS', icon: vitejs },
-  { name: 'Jest', icon: jest },
   { name: 'git', icon: git },
 ];
 

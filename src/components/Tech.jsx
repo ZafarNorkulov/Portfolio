@@ -16,8 +16,15 @@ const Tech = () => {
 
       <div className="flex flex-wrap justify-center gap-10 mt-14">
         {technologies.map((technology) => (
-          <div className="w-28 h-28" key={technology.name}>
+          <div className="group relative w-28 h-28" key={technology.name}>
             <BallCanvas icon={technology.icon} />
+            <span
+              className="pointer-events-none absolute left-1/2 -top-1 z-10 -translate-x-1/2
+              whitespace-nowrap rounded-md bg-jetLight px-3 py-1 text-[13px] font-semibold
+              text-timberWolf font-poppins opacity-0 shadow-lg transition-opacity
+              duration-200 group-hover:opacity-100">
+              {technology.name}
+            </span>
           </div>
         ))}
       </div>
