@@ -93,22 +93,22 @@ const services = [
 // Keep this list at 16 items or fewer: every ball is its own WebGL context
 // and browsers drop the oldest context after about 16.
 const technologies = [
-  { name: 'HTML 5', icon: html, ball: '#e34f26', color: '#e34f26' },
-  { name: 'CSS 3', icon: css, ball: '#2965f1', color: '#2965f1' },
-  { name: 'SCSS', icon: sass, ball: '#cc6699', color: '#cc6699' },
-  { name: 'JavaScript', icon: javascript, ball: '#c9a400', color: '#f7df1e' },
-  { name: 'TypeScript', icon: typescript, ball: '#3178c6', color: '#3178c6' },
-  { name: 'React JS', icon: reactjs, ball: '#0e7490', color: '#61dafb' },
-  { name: 'Next JS', icon: nextjs, color: '#ffffff' },
-  { name: 'React Native / Expo', icon: expo, color: '#8a8aff' },
-  { name: 'Telegram Mini Apps', icon: telegram, color: '#27a7e7' },
-  { name: 'TanStack Query', icon: reactquery, color: '#ff4154' },
-  { name: 'Redux', icon: redux, color: '#764abc' },
-  { name: 'Tailwind CSS', icon: tailwind, ball: '#0ea5e9', color: '#38bdf8' },
-  { name: 'Ant Design', icon: antd, color: '#1677ff' },
-  { name: 'Vite JS', icon: vitejs, color: '#9d6bff' },
-  { name: 'Jest', icon: jest, color: '#c21325' },
-  { name: 'git', icon: git, ball: '#f05032', color: '#f05032' },
+  { name: 'HTML 5', icon: html },
+  { name: 'CSS 3', icon: css },
+  { name: 'SCSS', icon: sass },
+  { name: 'JavaScript', icon: javascript },
+  { name: 'TypeScript', icon: typescript },
+  { name: 'React JS', icon: reactjs },
+  { name: 'Next JS', icon: nextjs },
+  { name: 'React Native / Expo', icon: expo },
+  { name: 'Telegram Mini Apps', icon: telegram },
+  { name: 'TanStack Query', icon: reactquery },
+  { name: 'Redux', icon: redux },
+  { name: 'Tailwind CSS', icon: tailwind },
+  { name: 'Ant Design', icon: antd },
+  { name: 'Vite JS', icon: vitejs },
+  { name: 'Jest', icon: jest },
+  { name: 'git', icon: git },
 ];
 
 export const aiTools = [
