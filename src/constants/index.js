@@ -92,20 +92,20 @@ const services = [
 // Keep this list at 16 items or fewer: every ball is its own WebGL context
 // and browsers drop the oldest context after about 16.
 const technologies = [
-  { name: 'HTML 5', icon: html },
-  { name: 'CSS 3', icon: css },
-  { name: 'SCSS', icon: sass },
-  { name: 'JavaScript', icon: javascript },
-  { name: 'TypeScript', icon: typescript },
-  { name: 'React JS', icon: reactjs },
-  { name: 'Next JS', icon: nextjs },
-  { name: 'React Native / Expo', icon: expo },
-  { name: 'TanStack Query', icon: reactquery },
-  { name: 'Redux', icon: redux },
-  { name: 'Tailwind CSS', icon: tailwind },
-  { name: 'Ant Design', icon: antd },
-  { name: 'Vite JS', icon: vitejs },
-  { name: 'git', icon: git },
+  { name: 'HTML 5', icon: html, group: 'Core' },
+  { name: 'CSS 3', icon: css, group: 'Core' },
+  { name: 'SCSS', icon: sass, group: 'Core' },
+  { name: 'JavaScript', icon: javascript, group: 'Core' },
+  { name: 'TypeScript', icon: typescript, group: 'Core' },
+  { name: 'React JS', icon: reactjs, group: 'Frameworks and libraries' },
+  { name: 'Next JS', icon: nextjs, group: 'Frameworks and libraries' },
+  { name: 'React Native / Expo', icon: expo, group: 'Frameworks and libraries' },
+  { name: 'TanStack Query', icon: reactquery, group: 'Frameworks and libraries' },
+  { name: 'Redux', icon: redux, group: 'Frameworks and libraries' },
+  { name: 'Tailwind CSS', icon: tailwind, group: 'UI and tooling' },
+  { name: 'Ant Design', icon: antd, group: 'UI and tooling' },
+  { name: 'Vite JS', icon: vitejs, group: 'UI and tooling' },
+  { name: 'git', icon: git, group: 'UI and tooling' },
 ];
 
 export const aiTools = [
