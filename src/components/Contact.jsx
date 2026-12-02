@@ -112,7 +112,7 @@ const Contact = () => {
       flex gap-10 overflow-hidden">
       <motion.div
         variants={slideIn('left', 'tween', 0.2, 1)}
-        className="flex-[0.75] bg-jet p-8 rounded-2xl">
+        className="flex-1 bg-jet p-8 rounded-2xl">
         <p className={styles.sectionSubText}>Get in touch</p>
         <h3 className={styles.sectionHeadTextLight}>Contact.</h3>
 
@@ -185,12 +185,10 @@ const Contact = () => {
 
       <motion.div
         variants={slideIn('right', 'tween', 0.2, 1)}
-        className="flex-[0.5] bg-jet p-8 rounded-2xl h-fit font-poppins">
+        className="flex-1 bg-jet p-8 rounded-2xl flex flex-col font-poppins">
         <p className={styles.sectionSubText}>Other ways</p>
-        <h3 className={`${styles.sectionHeadTextLight} !text-[40px]`}>
-          Reach me.
-        </h3>
-        <div className="mt-8 flex flex-col gap-4">
+        <h3 className={styles.sectionHeadTextLight}>Reach me.</h3>
+        <div className="mt-10 flex flex-1 flex-col justify-between gap-4">
           {channels.map((channel) => (
             <ChannelCard key={channel.label} {...channel} />
           ))}
