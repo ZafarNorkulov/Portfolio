@@ -56,6 +56,12 @@ export const profile = {
   phone: '+998 95 779 78 89',
   location: 'Tashkent, Uzbekistan · Remote',
   cvUrl: '/Zafar_Norkulov_CV.pdf',
+  telegram: 'https://t.me/Zafar_Norkulov',
+  telegramHandle: '@Zafar_Norkulov',
+  linkedin: 'https://www.linkedin.com/in/zafar-norkulov',
+  linkedinHandle: 'in/zafar-norkulov',
+  instagram: '',
+  instagramHandle: '',
   links: [
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/zafar-norkulov' },
     { label: 'GitHub', url: 'https://github.com/ZafarNorkulov' },
