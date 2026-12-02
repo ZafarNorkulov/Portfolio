@@ -1,3 +1,3 @@
-import BallCanvas from './Ball';
+import BallCanvas, { BallView, BallsCanvas } from './Ball';
 
-export { BallCanvas };
+export { BallCanvas, BallView, BallsCanvas };

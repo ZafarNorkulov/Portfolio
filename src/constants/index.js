@@ -20,6 +20,10 @@ import {
   stiTransportation,
   onlessCover,
   seedCover,
+  claudeIcon,
+  codexIcon,
+  geminiIcon,
+  kimiIcon,
 } from '../assets';
 import onlessLogo from '../assets/company/onless.svg';
 import mohirdevLogo from '../assets/company/mohirdev.svg';
@@ -108,11 +112,14 @@ const technologies = [
   { name: 'git', icon: git },
 ];
 
+export const aiAgents = [
+  { name: 'Claude Code', icon: claudeIcon },
+  { name: 'OpenAI Codex', icon: codexIcon },
+  { name: 'Antigravity (Gemini)', icon: geminiIcon },
+  { name: 'Kimi Code', icon: kimiIcon },
+];
+
 export const aiTools = [
-  'Claude Code',
-  'OpenAI Codex',
-  'Antigravity (Gemini)',
-  'Kimi Code',
   'Agentic coding',
   'AI tri-review',
   'Prompt & context engineering',

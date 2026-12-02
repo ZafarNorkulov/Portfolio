@@ -4,6 +4,7 @@ const Home = () => {
   return (
     <>
        <div className="relative z-0">
+        <div id="balls-root" />
         <div>
           <Navbar />
           <Hero />

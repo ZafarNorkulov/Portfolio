@@ -30,6 +30,10 @@ import typescript from "./tech/typescript.png";
 import nextjs from "./tech/nextjs.svg";
 import bootstrap from "./tech/bootstrap.png";
 import antd from "./tech/ant-design.svg";
+import claudeIcon from "./tech/claude-ai.svg";
+import codexIcon from "./tech/openai-codex.svg";
+import geminiIcon from "./tech/gemini-ag.svg";
+import kimiIcon from "./tech/kimi.svg";
 import vitejs from "./tech/vitejs.svg";
 import redux from "./tech/redux.svg";
 import reactquery from "./tech/reactquery.svg";
@@ -70,6 +74,10 @@ export {
   javascript,
   reactjs,
   antd,
+  claudeIcon,
+  codexIcon,
+  geminiIcon,
+  kimiIcon,
   tailwind,
   bootstrap,
   vitejs,
