@@ -10,13 +10,13 @@ const Tech = () => {
   return (
     <>
       <motion.div variants={textVariant()}>
-        <p className={styles.sectionSubTextLight}>My skills</p>
-        <h2 className={styles.sectionHeadTextLight}>Technologies.</h2>
+        <p className={styles.sectionSubText}>My skills</p>
+        <h2 className={styles.sectionHeadText}>Technologies.</h2>
       </motion.div>
 
       <div className="flex flex-wrap justify-center gap-10 mt-14">
         {technologies.map((technology) => (
-          <div className="group relative w-28 h-28" key={technology.name}>
+          <div className="group relative w-28 h-28 drop-shadow-[0_14px_12px_rgba(0,0,0,0.28)]" key={technology.name}>
             <BallCanvas icon={technology.icon} />
             <span
               className="pointer-events-none absolute left-1/2 -top-1 z-10 -translate-x-1/2
@@ -30,14 +30,14 @@ const Tech = () => {
       </div>
 
       <div className="mt-16">
-        <h3 className="text-timberWolf text-[24px] font-bold font-poppins">
+        <h3 className="text-eerieBlack text-[24px] font-bold font-poppins">
           AI development
         </h3>
         <div className="mt-4 flex flex-wrap gap-3">
           {aiTools.map((tool) => (
             <span
               key={tool}
-              className="text-timberWolf text-[14px] font-poppins py-2 px-4 rounded-full border border-taupe">
+              className="text-eerieBlack text-[14px] font-poppins py-2 px-4 rounded-full border border-taupe bg-white/60">
               {tool}
             </span>
           ))}
