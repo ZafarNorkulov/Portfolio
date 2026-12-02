@@ -31,7 +31,6 @@ import nextjs from "./tech/nextjs.png";
 import bootstrap from "./tech/bootstrap.png";
 import antd from "./tech/ant-design.svg";
 import vitejs from "./tech/vitejs.svg";
-import mui from "./tech/mui.svg";
 import redux from "./tech/redux.svg";
 import reactquery from "./tech/reactquery.svg";
 import expo from "./tech/expo.svg";
@@ -43,7 +42,6 @@ import topskill from "./company/topskill-modified.png";
 
 import onlessCover from "./projects/onless.jpg";
 import seedCover from "./projects/seed.jpg";
-import space from "./projects/space-hub.png";
 import golobe from "./projects/traveling.png";
 import topskillDashboard from "./projects/topskillDashboard.png";
 import stiTransportation from "./projects/stitransportation.png";
@@ -69,7 +67,6 @@ export {
   sass,
   nextjs,
   git,
-  mui,
   html,
   javascript,
   reactjs,
@@ -82,7 +79,6 @@ export {
   golobe,
   topskillDashboard,
   stiTransportation,
-  space,
   topskill,
   redux,
   reactquery,
