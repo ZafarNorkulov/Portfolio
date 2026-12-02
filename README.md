@@ -21,7 +21,3 @@ React 18, Vite, Tailwind CSS, Three.js (`@react-three/fiber`), Framer Motion, Em
 - LinkedIn: https://www.linkedin.com/in/zafar-norkulov
 - Telegram: https://t.me/Zafar_Norkulov
 - Email: norqulovzafar123@gmail.com
-
-## Credits
-
-The layout started from the open-source (MIT) [Portfolio-Template](https://github.com/shaqdeff/Portfolio-Template) by shaqdeff. All content, projects and experience here are Zafar Norkulov's own.
