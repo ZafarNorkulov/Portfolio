@@ -13,7 +13,7 @@ const Home = () => {
           <About />
         </div>
 
-        <div className="bg-[#e8e8eb] pb-10">
+        <div className="bg-tech bg-cover bg-center bg-no-repeat pb-10">
           <Tech />
         </div>
 
