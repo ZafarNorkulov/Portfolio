@@ -100,7 +100,6 @@ const technologies = [
   { name: 'React JS', icon: reactjs },
   { name: 'Next JS', icon: nextjs },
   { name: 'React Native / Expo', icon: expo },
-  { name: 'Telegram Mini Apps', icon: telegram },
   { name: 'TanStack Query', icon: reactquery },
   { name: 'Redux', icon: redux },
   { name: 'Tailwind CSS', icon: tailwind },
